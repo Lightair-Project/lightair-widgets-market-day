@@ -1,0 +1,273 @@
+{
+ "duration": {
+  "type": "number",
+  "label": "Seconds on screen",
+  "value": 7,
+  "min": 2,
+  "max": 60,
+  "group": "Alerts"
+ },
+ "showMessage": {
+  "type": "checkbox",
+  "label": "Show their message",
+  "value": true,
+  "group": "Alerts"
+ },
+ "speak": {
+  "type": "checkbox",
+  "label": "Read paid messages aloud",
+  "value": false,
+  "group": "Alerts"
+ },
+ "volume": {
+  "type": "slider",
+  "label": "Volume",
+  "value": 60,
+  "min": 0,
+  "max": 100,
+  "step": 1,
+  "group": "Alerts"
+ },
+ "followEnabled": {
+  "type": "checkbox",
+  "label": "Follows",
+  "value": true,
+  "group": "Follows"
+ },
+ "followText": {
+  "type": "text",
+  "label": "Tag",
+  "value": "New follow",
+  "group": "Follows"
+ },
+ "followVerb": {
+  "type": "text",
+  "label": "Action line",
+  "value": "wandered into the market",
+  "group": "Follows"
+ },
+ "followNote": {
+  "type": "text",
+  "label": "Chalk note",
+  "value": "grab a basket!",
+  "group": "Follows"
+ },
+ "followSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Follows"
+ },
+ "subEnabled": {
+  "type": "checkbox",
+  "label": "Subscriptions",
+  "value": true,
+  "group": "Subscriptions"
+ },
+ "subText": {
+  "type": "text",
+  "label": "Tag",
+  "value": "New sub",
+  "group": "Subscriptions"
+ },
+ "subVerb": {
+  "type": "text",
+  "label": "Action line",
+  "value": "subscribed at the stall",
+  "group": "Subscriptions"
+ },
+ "subNote": {
+  "type": "text",
+  "label": "Default note",
+  "value": "a seat at the best stall",
+  "group": "Subscriptions"
+ },
+ "subSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Subscriptions"
+ },
+ "paidEnabled": {
+  "type": "checkbox",
+  "label": "Donations",
+  "value": true,
+  "group": "Donations"
+ },
+ "paidText": {
+  "type": "text",
+  "label": "Tag",
+  "value": "Donation",
+  "group": "Donations"
+ },
+ "paidVerb": {
+  "type": "text",
+  "label": "Action line",
+  "value": "sent a donation",
+  "group": "Donations"
+ },
+ "paidNote": {
+  "type": "text",
+  "label": "Default note",
+  "value": "for the seed fund!",
+  "group": "Donations"
+ },
+ "paidMin": {
+  "type": "number",
+  "label": "At least",
+  "value": 0,
+  "min": 0,
+  "group": "Donations"
+ },
+ "paidSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Donations"
+ },
+ "cheerEnabled": {
+  "type": "checkbox",
+  "label": "Cheers",
+  "value": true,
+  "group": "Cheers"
+ },
+ "cheerText": {
+  "type": "text",
+  "label": "Tag",
+  "value": "Cheer",
+  "group": "Cheers"
+ },
+ "cheerVerb": {
+  "type": "text",
+  "label": "Action line",
+  "value": "cheered with bits",
+  "group": "Cheers"
+ },
+ "cheerNote": {
+  "type": "text",
+  "label": "Default note",
+  "value": "ripe and ready!",
+  "group": "Cheers"
+ },
+ "cheerMin": {
+  "type": "number",
+  "label": "At least (bits)",
+  "value": 0,
+  "min": 0,
+  "group": "Cheers"
+ },
+ "cheerSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Cheers"
+ },
+ "raidEnabled": {
+  "type": "checkbox",
+  "label": "Raids",
+  "value": true,
+  "group": "Raids"
+ },
+ "raidText": {
+  "type": "text",
+  "label": "Tag",
+  "value": "Raid",
+  "group": "Raids"
+ },
+ "raidVerb": {
+  "type": "text",
+  "label": "Action line",
+  "value": "arrived with a cart",
+  "group": "Raids"
+ },
+ "raidUnit": {
+  "type": "text",
+  "label": "Viewer word",
+  "value": "people",
+  "group": "Raids"
+ },
+ "raidNote": {
+  "type": "text",
+  "label": "Chalk note",
+  "value": "plenty of room by the apples",
+  "group": "Raids"
+ },
+ "raidSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Raids"
+ },
+ "redeemEnabled": {
+  "type": "checkbox",
+  "label": "Channel point redeems",
+  "value": true,
+  "group": "Redeems"
+ },
+ "redeemText": {
+  "type": "text",
+  "label": "Tag",
+  "value": "Redeem",
+  "group": "Redeems"
+ },
+ "redeemVerb": {
+  "type": "text",
+  "label": "Action prefix",
+  "value": "redeemed",
+  "group": "Redeems"
+ },
+ "redeemNote": {
+  "type": "text",
+  "label": "Default note",
+  "value": "fresh from the market cart!",
+  "group": "Redeems"
+ },
+ "redeemSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Redeems"
+ },
+ "season": {
+  "type": "dropdown",
+  "label": "Season palette",
+  "value": "summer",
+  "options": {
+   "spring": "Spring",
+   "summer": "Summer",
+   "autumn": "Autumn",
+   "winter": "Winter"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Gingham colour",
+  "value": "#C0392E",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 96,
+  "min": 50,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

@@ -1,0 +1,180 @@
+@font-face{font-family:'Fredoka';src:url(fonts/fredoka-600-latin.woff) format('woff');font-weight:600;font-style:normal;font-display:block}
+@font-face{font-family:'Nunito';src:url(fonts/nunito-700-latin.woff) format('woff');font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:'Nunito';src:url(fonts/nunito-800-latin.woff) format('woff');font-weight:800;font-style:normal;font-display:block}
+@font-face{font-family:'Patrick Hand';src:url(fonts/patrick-hand-400-latin.woff) format('woff');font-weight:400;font-style:normal;font-display:block}
+/* The packs' shared base, put in front of every widget's own style.css when a pack is built. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+img.emote { display: inline-block; vertical-align: middle; }
+/* Reduce motion (the widget's setting, or the computer's): entrances become short fades, and
+   nothing loops. A widget's own CSS can refine this under .reduce-motion. */
+.reduce-motion *, .reduce-motion *::before, .reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 160ms !important;
+}
+
+/* Market Day: gingham, wood crates, cream plates, chalk prices. */
+:root {
+  --g: #C0392E;
+  --gi: #FFFFFF;
+  --g50: rgba(192, 57, 46, 0.5);
+  --g45: rgba(192, 57, 46, 0.45);
+  --leaf: #4C8A3C;
+  --wood: #B07A45;
+  --ink: #3A2A1A;
+  --cream: #FFF8E6;
+  --plate: rgba(255, 248, 230, 0.96);
+  --chalk-bg: #2F3B35;
+  --chalk: #F4F1E8;
+  --s: 1;
+  --pa: 0.96;
+}
+.md-w {
+  position: relative;
+  overflow: hidden;
+  color: var(--ink);
+  font: 700 calc(22px * var(--s))/1.25 'Nunito', system-ui, sans-serif;
+}
+.fr {
+  font-family: 'Fredoka', system-ui, sans-serif;
+  font-weight: 600;
+}
+.ch {
+  font-family: 'Patrick Hand', cursive, sans-serif;
+  font-weight: 400;
+}
+.tag {
+  display: inline-block;
+  padding: 0 12px;
+  border-radius: 99px;
+  background: var(--g);
+  color: var(--gi);
+  font: 800 calc(17px * var(--s))/1.55 'Nunito', system-ui, sans-serif;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.cream {
+  background: var(--plate);
+  border-radius: 10px;
+  box-shadow: 0 3px 0 rgba(58, 42, 26, .3);
+}
+.wood {
+  background:
+    repeating-linear-gradient(0deg, rgba(60, 30, 10, .18) 0 2px, transparent 2px 40px),
+    repeating-linear-gradient(90deg, transparent 0 150px, rgba(60, 30, 10, .25) 150px 152px),
+    var(--wood);
+  border-radius: 12px;
+  box-shadow: 0 5px 0 #6a4524, 0 12px 24px rgba(0, 0, 0, .3);
+}
+.ell {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mdc-wrap {
+  width: 500px;
+  height: 700px;
+}
+.mdc-list {
+  position: absolute;
+  inset: 0;
+  padding: 14px 22px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 14px;
+  -webkit-mask-image: linear-gradient(transparent 0, #000 90px);
+  mask-image: linear-gradient(transparent 0, #000 90px);
+}
+.mdc-st {
+  filter: drop-shadow(0 3px 0 rgba(58, 42, 26, .3));
+  transform-origin: 50% 0;
+  transform: rotate(var(--rot, 0deg));
+  transition: opacity .35s ease, transform .35s cubic-bezier(.22, .82, .32, 1);
+}
+.mdc-st.in {
+  animation: mdcin .36s cubic-bezier(.22, .82, .32, 1) both;
+}
+.mdc-st.gone {
+  opacity: 0;
+  transform: translateY(-8px) rotate(var(--rot, 0deg));
+}
+@keyframes mdcin {
+  0% { transform: translateY(-14px) rotate(calc(var(--rot, 0deg) + 2deg)); opacity: 0; }
+  100% { transform: rotate(var(--rot, 0deg)); opacity: 1; }
+}
+.reduce-motion .mdc-st.in {
+  animation: none !important;
+}
+.mdc-awn {
+  height: 14px;
+  border: 3px solid #7C5230;
+  border-bottom: 0;
+  border-radius: 9px 9px 0 0;
+  background: repeating-linear-gradient(90deg, var(--g) 0 22px, var(--cream) 22px 44px);
+}
+.mdc-scal {
+  height: 11px;
+  margin: 0 3px;
+  background:
+    radial-gradient(circle at 11px 0, var(--g) 10px, transparent 10.8px) 0 0/44px 11px repeat-x,
+    radial-gradient(circle at 33px 0, var(--cream) 10px, transparent 10.8px) 0 0/44px 11px repeat-x;
+  position: relative;
+  z-index: 1;
+}
+.mdc-body {
+  margin-top: -11px;
+  padding: 18px 16px 9px;
+  background: var(--plate);
+  border: 3px solid #7C5230;
+  border-top: 0;
+  border-radius: 0 0 10px 10px;
+}
+.mdc-hd {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.mdc-role {
+  flex: none;
+  font-size: calc(16px * var(--s));
+  font-weight: 800;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: #fff;
+  border-radius: 99px;
+  padding: 0 9px;
+  line-height: 1.5;
+}
+.mdc-nm {
+  font-family: 'Fredoka', system-ui, sans-serif;
+  font-weight: 600;
+  font-size: calc(23px * var(--s));
+  line-height: 1.1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.mdc-pf {
+  width: 18px;
+  height: 18px;
+  margin-left: auto;
+  flex: none;
+  opacity: .78;
+}
+.mdc-tx {
+  font-size: calc(24px * var(--s));
+  line-height: 1.18;
+  margin-top: 2px;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+.mdc-tx img.emote {
+  height: 1.3em;
+  width: auto;
+}

@@ -1,0 +1,106 @@
+{
+ "showFollow": {
+  "type": "checkbox",
+  "label": "Latest follower",
+  "value": true,
+  "group": "Ticker"
+ },
+ "showSub": {
+  "type": "checkbox",
+  "label": "Latest sub",
+  "value": true,
+  "group": "Ticker"
+ },
+ "showTop": {
+  "type": "checkbox",
+  "label": "Top gift",
+  "value": true,
+  "group": "Ticker"
+ },
+ "showCheer": {
+  "type": "checkbox",
+  "label": "Latest cheer",
+  "value": true,
+  "group": "Ticker"
+ },
+ "seconds": {
+  "type": "number",
+  "label": "Seconds each",
+  "value": 8,
+  "min": 3,
+  "max": 60,
+  "group": "Ticker"
+ },
+ "followLabel": {
+  "type": "text",
+  "label": "Follower tag",
+  "value": "Latest follow",
+  "group": "Words"
+ },
+ "subLabel": {
+  "type": "text",
+  "label": "Sub tag",
+  "value": "Latest sub",
+  "group": "Words"
+ },
+ "topLabel": {
+  "type": "text",
+  "label": "Top gift tag",
+  "value": "Top gift",
+  "group": "Words"
+ },
+ "cheerLabel": {
+  "type": "text",
+  "label": "Cheer tag",
+  "value": "Latest cheer",
+  "group": "Words"
+ },
+ "emptyText": {
+  "type": "text",
+  "label": "Empty state",
+  "value": "Market is open",
+  "group": "Words"
+ },
+ "season": {
+  "type": "dropdown",
+  "label": "Season palette",
+  "value": "summer",
+  "options": {
+   "spring": "Spring",
+   "summer": "Summer",
+   "autumn": "Autumn",
+   "winter": "Winter"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Gingham colour",
+  "value": "#C0392E",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 96,
+  "min": 50,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

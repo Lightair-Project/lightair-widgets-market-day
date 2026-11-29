@@ -1,0 +1,97 @@
+{
+ "maxMessages": {
+  "type": "slider",
+  "label": "Messages shown",
+  "value": 8,
+  "min": 1,
+  "max": 20,
+  "step": 1,
+  "group": "Chat"
+ },
+ "lifetime": {
+  "type": "number",
+  "label": "Hide after (seconds, 0: never)",
+  "value": 0,
+  "min": 0,
+  "max": 600,
+  "group": "Chat"
+ },
+ "platforms": {
+  "type": "text",
+  "label": "Platforms (blank for all, e.g. twitch,youtube)",
+  "value": "",
+  "group": "Chat"
+ },
+ "hideCommands": {
+  "type": "checkbox",
+  "label": "Hide commands (!…)",
+  "value": true,
+  "group": "Chat"
+ },
+ "hideUsers": {
+  "type": "text",
+  "label": "Hide these names (bots)",
+  "value": "",
+  "group": "Chat"
+ },
+ "showBadges": {
+  "type": "checkbox",
+  "label": "Role badges",
+  "value": true,
+  "group": "Chat"
+ },
+ "showPlatform": {
+  "type": "checkbox",
+  "label": "Platform icons",
+  "value": true,
+  "group": "Chat"
+ },
+ "ownColours": {
+  "type": "checkbox",
+  "label": "Viewers' own name colours",
+  "value": false,
+  "group": "Chat"
+ },
+ "season": {
+  "type": "dropdown",
+  "label": "Season palette",
+  "value": "summer",
+  "options": {
+   "spring": "Spring",
+   "summer": "Summer",
+   "autumn": "Autumn",
+   "winter": "Winter"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Gingham colour",
+  "value": "#C0392E",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 96,
+  "min": 50,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Heading",
+  "value": "Today at the stalls",
+  "group": "Recent events"
+ },
+ "rows": {
+  "type": "slider",
+  "label": "Rows",
+  "value": 5,
+  "min": 1,
+  "max": 6,
+  "step": 1,
+  "group": "Recent events"
+ },
+ "kinds": {
+  "type": "dropdown",
+  "label": "Show",
+  "value": "all",
+  "options": {
+   "all": "Every kind",
+   "money": "Donations and cheers",
+   "subs": "Subs and gifts",
+   "follows": "Follows"
+  },
+  "group": "Recent events"
+ },
+ "followLabel": {
+  "type": "text",
+  "label": "Follow tag",
+  "value": "follow",
+  "group": "Words"
+ },
+ "subLabel": {
+  "type": "text",
+  "label": "Sub tag",
+  "value": "sub",
+  "group": "Words"
+ },
+ "raidLabel": {
+  "type": "text",
+  "label": "Raid tag",
+  "value": "raid",
+  "group": "Words"
+ },
+ "redeemLabel": {
+  "type": "text",
+  "label": "Redeem tag",
+  "value": "redeem",
+  "group": "Words"
+ },
+ "emptyText": {
+  "type": "text",
+  "label": "Empty state",
+  "value": "Market is just opening...",
+  "group": "Words"
+ },
+ "season": {
+  "type": "dropdown",
+  "label": "Season palette",
+  "value": "summer",
+  "options": {
+   "spring": "Spring",
+   "summer": "Summer",
+   "autumn": "Autumn",
+   "winter": "Winter"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Gingham colour",
+  "value": "#C0392E",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 96,
+  "min": 50,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}
